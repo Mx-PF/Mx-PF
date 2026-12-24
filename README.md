@@ -11,7 +11,7 @@
 - <b>Virtual Private Network</b>
   - [VPN Setup in Virtual Machine ](https://github.com/Mx-PF/VPN-setup)
 
-<h2>📲Connect with me:</h2>
+
 
 [<img align="left" alt="Mike | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][Linkedin]
 
@@ -19,4 +19,4 @@
 
 [Linkedin]:https://www.linkedin.com/in/mayco-p-299226169/ 
 
-[Course Careers]:https://profile.coursecareers.com/it/mayco.petitfere
+
